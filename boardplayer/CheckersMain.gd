@@ -12,7 +12,7 @@ const DEFAULT_INTERNET_PORT = 54321
 
 var network_address = "localhost"
 var network_port = 54321
-var internet_address = "51.161.152.131"
+var internet_address = "k4gi.xyz" #"51.161.152.131"
 var internet_port = 54321
 
 var opponent_peer_id = null
